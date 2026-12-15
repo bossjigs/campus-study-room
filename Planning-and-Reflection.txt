@@ -1,0 +1,41 @@
+WEB PROGRAMMING LABORATORY ACTIVITY 3
+Campus Library Study Room Request
+
+Project plan
+
+Who will use the page?
+Students who need a quiet room for a group project or review session.
+
+What task will they complete?
+They will request a preferred date and time for a group study session.
+
+What information does the form need?
+Full name, preferred date, preferred time, and group size.
+
+What should appear after submission?
+A preview that shows the requester’s name, preferred date and time, and
+number of students. This class demo runs in the browser.
+
+Two design choices
+
+1. The room capacity appears under the group size field so students can
+   check whether their group fits before they submit.
+2. The result appears below the button so students can check it alongside
+   the details already in the form.
+
+Reflection
+
+What problem does the page solve, and for whom?
+It helps student groups put the details of a study room request in one place
+and check them before sharing the request with library staff.
+
+Which design choice did you make for those users, and why?
+The form uses two columns on a wide screen and one column on a phone. The
+single column gives phone users enough room to read the labels and use the
+date picker without scrolling sideways.
+
+What does the JavaScript validation rule check?
+It checks whether the group exceeds the room’s six-person capacity. If a
+student enters seven, the page shows the allowed range and keeps the entries.
+Changing the count to two clears the error, resets the form, and displays
+the request preview.

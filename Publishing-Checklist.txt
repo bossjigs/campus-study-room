@@ -1,0 +1,12 @@
+GITHUB PAGES SUBMISSION
+
+1. Publish index.html, style.css, and script.js from the campus-study-room
+   folder to the root of a new public GitHub repo named campus-study-room.
+2. In Settings > Pages, choose Deploy from a branch, then main and /(root).
+3. Open the live site in a private browser window. Test with sample details.
+   First enter 7 students, then change the group size to 2 and submit again.
+4. Capture the successful request preview with the live URL in the address
+   bar. Add it to the screenshots folder as 04-live-success.png.
+5. Draw your paper wireframe using Wireframe.png as a reference and add a
+   photo or scan to the ZIP.
+6. Submit the repository URL, the GitHub Pages URL, and the finished ZIP.
